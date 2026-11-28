@@ -1,0 +1,12 @@
+dvc
+mlflow
+optuna
+optuna-integration
+scikit-learn
+pandas
+numpy
+scipy
+pyyaml
+joblib
+pytest
+streamlit
